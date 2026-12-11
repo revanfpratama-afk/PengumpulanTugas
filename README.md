@@ -53,20 +53,24 @@ Aplikasi web **Sistem Pengumpulan Tugas (SIPETUG)** dirancang untuk membantu pen
 Berikut beberapa tampilan antarmuka **SIPETUG** pada peramban web:
 
 ### Halaman Login
-![Halaman Login SIPETUG]<img width="960" height="504" alt="image" src="https://github.com/user-attachments/assets/1a4c7412-4a55-4f3d-9c55-ee9e517833b6" />
+<img width="846" height="419" alt="Cuplikan layar 2026-12-12 005222" src="https://github.com/user-attachments/assets/5fc7e714-796b-418a-a283-b5bf55274e6d" />
 
 
 ### Portal Siswa — Menu Tugas
-![Portal Siswa Menu Tugas]<img width="960" height="504" alt="image" src="https://github.com/user-attachments/assets/d8e5cdc1-04b7-480e-a99f-76a12d19a3ca" />
+<img width="946" height="473" alt="image" src="https://github.com/user-attachments/assets/ba42bd93-97a0-4896-9bf4-df7f307999c4" />
+
 
 
 ### Portal Guru — Dashboard
-![Portal Guru Penilaian]<img width="960" height="504" alt="image" src="https://github.com/user-attachments/assets/0e56bd87-fec3-4d9c-a5d3-5e6979e7e675" />
+<img width="836" height="419" alt="image" src="https://github.com/user-attachments/assets/3d1bf54a-6374-49c3-b69f-4d54122a0fe4" />
+
 
 
 ### Portal Admin — Overview & Kelola Pengguna
-![Portal Admin Overview]<img width="960" height="504" alt="image" src="https://github.com/user-attachments/assets/d3d3f2a6-9350-43c4-b96b-6236f66d0e0e" />
-<img width="960" height="504" alt="image" src="https://github.com/user-attachments/assets/8722d506-942b-45d4-80c5-364fb1bc42fe" />
+<img width="845" height="419" alt="image" src="https://github.com/user-attachments/assets/adf14c9d-593b-491d-9923-be23d3d8e1fe" />
+
+<img width="844" height="419" alt="image" src="https://github.com/user-attachments/assets/59d706f6-eed5-4988-a4ec-2d69d2de3bc5" />
+
 
 ## Tim Pengembang (Kelompok 6 — PTI25A)
 
