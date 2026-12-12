@@ -4,6 +4,18 @@ Pengumpulan tugas yang masih manual (buku tugas fisik) membuat tugas sulit ditem
 
 Aplikasi web **Sistem Pengumpulan Tugas (SIPETUG)** dirancang untuk membantu pengelolaan pengumpulan, pemantauan status, penilaian, dan rekapitulasi tugas siswa secara digital lalu dikembangkan sebagai bagian dari proyek mata kuliah **Administrasi Digital** (Program Studi Pendidikan Teknologi Informasi, FKIP Universitas Lampung).
 
+## Tautan Live Demo
+
+Aplikasi dapat diakses secara publik melalui: [https://pengumpulantugas.liveblog365.com/Pengumpulan_tugas/index.php](https://pengumpulantugas.liveblog365.com/Pengumpulan_tugas/index.php)
+
+## Akun Demo
+
+| Peran | NISN / Email | Kata Sandi | Keterangan |
+| :--- | :--- | :--- | :--- |
+| **Siswa** | `12345` | `3` | Bisa daftar akun sendiri |
+| **Guru** | `nanda@gmail.com` | `1` | Bisa daftar akun sendiri |
+| **Admin** | `admin@gmail` | `2` | Akun pengelola sistem |
+
 
 ## Teknologi yang Digunakan
 
@@ -36,17 +48,18 @@ Aplikasi web **Sistem Pengumpulan Tugas (SIPETUG)** dirancang untuk membantu pen
 4. Buka `koneksi.php` dan sesuaikan pengaturan koneksi basis data (`host`, `username`, `password`, dan nama database) dengan konfigurasi lokal Anda.
 5. Pastikan folder `uploads/` tersedia di direktori utama proyek dan memiliki izin tulis agar berkas tugas yang diunggah siswa dapat tersimpan dengan baik.
 
-### 3. Cara Penggunaan
+### Cara Penggunaan
 
-1. **Akses Aplikasi:** Buka tautan *live demo* di `https://pengumpulantugas.liveblog365.com/Pengumpulan_tugas/` (atau `http://localhost/Pengumpulan_tugas/` jika menjalankan secara lokal).
+1. **Akses Aplikasi:** Buka [https://pengumpulantugas.liveblog365.com/Pengumpulan_tugas/index.php](https://pengumpulantugas.liveblog365.com/Pengumpulan_tugas/index.php) pada peramban web (atau `http://localhost/Pengumpulan_tugas/index.php` jika menjalankan secara lokal).
 2. **Daftar atau Masuk Akun:**
    - Buat akun baru melalui `daftar.php` (untuk peran yang didukung), atau
-   - Masuk menggunakan kredensial yang sesuai lalu pilih peran (Siswa, Guru, atau Admin; *dashboard* admin dapat diakses melalui `https://pengumpulantugas.liveblog365.com/Pengumpulan_tugas/admin/index.php` setelah *login* sesuai hak akses).
+   - Masuk menggunakan kredensial yang sesuai lalu pilih peran (**Siswa**, **Guru**, atau **Admin**).
 3. **Penggunaan Berdasarkan Peran:**
-   - **Siswa:** Buka menu Tugas untuk melihat tenggat, mengisi catatan, dan mengunggah berkas jawaban (maksimal 10 MB); cek Nilai untuk melihat hasil pemeriksaan serta Akun untuk pengaturan akun/kata sandi.
-   - **Guru:** Gunakan Buat Tugas untuk menyusun tugas per kelas dan mata pelajaran, Penilaian untuk memeriksa tugas dan memberi nilai/catatan, serta Rekap Excel untuk mengunduh rekapitulasi nilai.
-   - **Admin:** Pantau ringkasan sistem di Overview, kelola akun pengguna di Pengguna, serta pantau progres pengumpulan di Monitoring.
-4. **Keluar dari Sistem:** Klik tombol Logout (`logout.php`) pada bilah atas setelah selesai menggunakan aplikasi.
+   - **Siswa:** Buka menu **Tugas** untuk melihat tenggat, mengisi catatan, dan mengunggah berkas jawaban (maksimal 10 MB); cek **Nilai** untuk melihat hasil pemeriksaan serta **Akun** untuk pengaturan akun/kata sandi.
+   - **Guru:** Gunakan **Buat Tugas** untuk menyusun tugas per kelas dan mata pelajaran, **Penilaian** untuk memeriksa tugas dan memberi nilai/catatan, serta **Rekap Excel** untuk mengunduh rekapitulasi nilai.
+   - **Admin:** Pantau ringkasan sistem di **Overview**, kelola akun pengguna di **Pengguna**, serta pantau progres pengumpulan di **Monitoring**.
+4. **Keluar dari Sistem:** Klik tombol **Logout** (`logout.php`) pada bilah atas setelah selesai menggunakan aplikasi.
+
 
 ## Dokumentasi Aplikasi
 
